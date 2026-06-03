@@ -1,0 +1,18 @@
+$ go test -run='^$' -bench='^Benchmark(BuildProtobufRuntime|ProtobufSerdeSerialize|ProtobufSerdeSerializeViaDecodeArgument)$' -benchmem -benchtime=2s ./pkg/kafka/
+
+goos: darwin · goarch: arm64 · cpu: Apple M3 Pro
+
+BEFORE  (main @ d87e394, no descriptor cache)
+BenchmarkBuildProtobufRuntime-12                            44826      52219 ns/op    74422 B/op    605 allocs/op
+BenchmarkProtobufSerdeSerialize-12                          35967      72273 ns/op    77514 B/op    679 allocs/op
+BenchmarkProtobufSerdeSerializeViaDecodeArgument-12         34755      78677 ns/op    81586 B/op    751 allocs/op
+
+AFTER   (perf/protobuf-descriptor-cache)
+BenchmarkBuildProtobufRuntime-12                          3844336        542.1 ns/op     840 B/op     10 allocs/op
+BenchmarkProtobufSerdeSerialize-12                         503594       4899   ns/op    3820 B/op     84 allocs/op
+BenchmarkProtobufSerdeSerializeViaDecodeArgument-12        218026      10870   ns/op    7773 B/op    155 allocs/op
+
+DELTA (AFTER / BEFORE)
+BuildProtobufRuntime                  -98.96 % ns/op   -98.87 % B/op   -98.35 % allocs/op
+ProtobufSerdeSerialize                -93.22 % ns/op   -95.07 % B/op   -87.63 % allocs/op
+ProtobufSerdeSerializeViaDecodeArgument  -86.18 % ns/op  -90.47 % B/op  -79.36 % allocs/op

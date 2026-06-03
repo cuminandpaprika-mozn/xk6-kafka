@@ -1,0 +1,9 @@
+goos: darwin
+goarch: arm64
+pkg: github.com/mostafa/xk6-kafka/v2/pkg/kafka
+cpu: Apple M3 Pro
+BenchmarkBuildProtobufRuntime-12                       	 3844336	       542.1 ns/op	     840 B/op	      10 allocs/op
+BenchmarkProtobufSerdeSerializeViaDecodeArgument-12    	  218026	     10870 ns/op	    7773 B/op	     155 allocs/op
+BenchmarkProtobufSerdeSerialize-12                     	  503594	      4899 ns/op	    3820 B/op	      84 allocs/op
+PASS
+ok  	github.com/mostafa/xk6-kafka/v2/pkg/kafka	8.390s

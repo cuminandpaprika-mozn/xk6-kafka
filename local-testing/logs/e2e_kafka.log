@@ -1,0 +1,80 @@
+
+
+     execution: local
+        script: /Users/jackzheng/dev/xk6-kafka/scripts/test_protobuf_with_schema_registry.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: 1 iterations for each of 1 VUs (maxDuration: 10m0s, gracefulStop: 30s)
+
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 2       0.847097/s
+    checks_succeeded...: 100.00% 2 out of 2
+    checks_failed......: 0.00%   0 out of 2
+
+    ✓ 1 message returned
+    ✓ protobuf payload is decoded
+
+    CUSTOM
+    kafka_reader_dial_count............: 1     0.423549/s
+    kafka_reader_dial_seconds..........: avg=0s      min=0s      med=0s      max=0s      p(90)=0s      p(95)=0s     
+    kafka_reader_error_count...........: 0     0/s
+    kafka_reader_fetch_bytes...........: 27 B  11 B/s
+    kafka_reader_fetch_bytes_max.......: 0     min=0      max=0 
+    kafka_reader_fetch_bytes_min.......: 0     min=0      max=0 
+    kafka_reader_fetch_size............: 1     0.423549/s
+    kafka_reader_fetch_wait_max........: 0s    min=0s     max=0s
+    kafka_reader_fetches_count.........: 2     0.847097/s
+    kafka_reader_lag...................: 0     min=0      max=0 
+    kafka_reader_message_bytes.........: 27 B  11 B/s
+    kafka_reader_message_count.........: 1     0.423549/s
+    kafka_reader_offset................: 0     min=0      max=0 
+    kafka_reader_queue_capacity........: 0     min=0      max=0 
+    kafka_reader_queue_length..........: 0     min=0      max=0 
+    kafka_reader_read_seconds..........: avg=22.82ms min=22.82ms med=22.82ms max=22.82ms p(90)=22.82ms p(95)=22.82ms
+    kafka_reader_rebalance_count.......: 0     0/s
+    kafka_reader_timeouts_count........: 0     0/s
+    kafka_reader_wait_seconds..........: avg=0s      min=0s      med=0s      max=0s      p(90)=0s      p(95)=0s     
+    kafka_writer_acks_required.........: 0     min=0      max=0 
+    kafka_writer_async.................: 0.00% 0 out of 1
+    kafka_writer_attempts_max..........: 0     min=0      max=0 
+    kafka_writer_batch_bytes...........: 50 B  21 B/s
+    kafka_writer_batch_max.............: 0     min=0      max=0 
+    kafka_writer_batch_queue_seconds...: avg=0s      min=0s      med=0s      max=0s      p(90)=0s      p(95)=0s     
+    kafka_writer_batch_seconds.........: avg=24.75µs min=24.75µs med=24.75µs max=24.75µs p(90)=24.75µs p(95)=24.75µs
+    kafka_writer_batch_size............: 1     0.423549/s
+    kafka_writer_batch_timeout.........: 0s    min=0s     max=0s
+    kafka_writer_error_count...........: 0     0/s
+    kafka_writer_message_bytes.........: 50 B  21 B/s
+    kafka_writer_message_count.........: 1     0.423549/s
+    kafka_writer_read_timeout..........: 0s    min=0s     max=0s
+    kafka_writer_retries_count.........: 0     0/s
+    kafka_writer_wait_seconds..........: avg=0s      min=0s      med=0s      max=0s      p(90)=0s      p(95)=0s     
+    kafka_writer_write_count...........: 1     0.423549/s
+    kafka_writer_write_seconds.........: avg=24.75µs min=24.75µs med=24.75µs max=24.75µs p(90)=24.75µs p(95)=24.75µs
+    kafka_writer_write_timeout.........: 0s    min=0s     max=0s
+
+    EXECUTION
+    iteration_duration.................: avg=27.45ms min=27.45ms med=27.45ms max=27.45ms p(90)=27.45ms p(95)=27.45ms
+    iterations.........................: 1     0.423549/s
+    vus................................: 0     min=0      max=0 
+    vus_max............................: 1     min=1      max=1 
+
+    NETWORK
+    data_received......................: 0 B   0 B/s
+    data_sent..........................: 0 B   0 B/s
+
+
+
+
+running (00m02.4s), 0/1 VUs, 1 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  00m00.0s/10m0s  1/1 iters, 1 per VU
